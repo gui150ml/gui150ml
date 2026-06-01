@@ -3,6 +3,6 @@
 🎓 Computer Science student
 
 
-## 🚀 Tecnologias
+## 🚀 Tech Stack & Tools
 
 [![My Skills](https://skillicons.dev/icons?i=c,python,linux,git,github)](https://skillicons.dev)
